@@ -1,12 +1,12 @@
 {
-  "version_code": 500,
-  "version_name": "2.0.0",
-  "version_label": "v2.0.0-20261208",
+  "version_code": 501,
+  "version_name": "2.0.1",
+  "version_label": "v2.0.1-20261208",
   "apk_url": "https://github.com/Cyberbreach/mugiwara-stream-releases/releases/download/latest/mugiwara-stream-tv.apk",
-  "apk_url_mirror": "https://backend.mugiwara.top/download/mugiwara-stream-v2.0.0-20261208.apk",
+  "apk_url_mirror": "https://backend.mugiwara.top/download/mugiwara-stream-v2.0.1-20261208.apk",
   "size_mb": 52,
   "min_supported_code": 30,
   "force_update": false,
-  "release_notes": "Mugiwara V2: Natale, badge NUOVO FILM/EPISODIO/QUALITÀ, Top 10, I titoli del momento, In arrivo con Avvisami, nuova pagina Anime con calendario, La mia Mugiwara",
-  "released_at": "2026-12-08T09:02:48Z"
+  "release_notes": "Mugiwara 2.0.1: Home più fluida sui box TV, aggiornamenti più affidabili (ripresa download, controllo spazio, messaggi chiari), nuovo accesso «La mia Mugiwara» in Home, episodi delle serie corretti",
+  "released_at": "2026-12-08T14:37:05Z"
 }
