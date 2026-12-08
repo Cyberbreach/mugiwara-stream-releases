@@ -1,12 +1,12 @@
 {
-  "version_code": 407,
-  "version_name": "1.4.52",
-  "version_label": "mobile-v1.4.52-20261208",
+  "version_code": 500,
+  "version_name": "2.0.0",
+  "version_label": "mobile-v2.0.0-20261208",
   "apk_url": "https://github.com/Cyberbreach/mugiwara-stream-releases/releases/download/latest/mugiwara-stream-mobile.apk",
-  "apk_url_mirror": "https://backend.mugiwara.top/download/mugiwara-stream-mobile-v1.4.52-20261208.apk",
+  "apk_url_mirror": "https://backend.mugiwara.top/download/mugiwara-stream-mobile-v2.0.0-20261208.apk",
   "size_mb": 58,
   "min_supported_code": 30,
   "force_update": false,
-  "release_notes": "Modifica nome e avatar del profilo; grafiche nuove per Novità, Nuovi episodi e Continua a guardare; cambio stagione nella lista episodi del player; invito ad aggiornare se l'app crasha spesso",
-  "released_at": "2026-12-08T07:12:05Z"
+  "release_notes": "Mugiwara V2: Natale, badge NUOVO FILM/EPISODIO/QUALITÀ, Top 10, I titoli del momento, In arrivo con Avvisami, nuova pagina Anime con calendario, La mia Mugiwara",
+  "released_at": "2026-12-08T09:02:48Z"
 }
