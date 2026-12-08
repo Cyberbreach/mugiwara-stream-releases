@@ -1,12 +1,12 @@
 {
-  "version_code": 501,
-  "version_name": "2.0.1",
-  "version_label": "mobile-v2.0.1-20261208",
+  "version_code": 502,
+  "version_name": "2.0.2",
+  "version_label": "mobile-v2.0.2-20261208",
   "apk_url": "https://github.com/Cyberbreach/mugiwara-stream-releases/releases/download/latest/mugiwara-stream-mobile.apk",
-  "apk_url_mirror": "https://backend.mugiwara.top/download/mugiwara-stream-mobile-v2.0.1-20261208.apk",
+  "apk_url_mirror": "https://backend.mugiwara.top/download/mugiwara-stream-mobile-v2.0.2-20261208.apk",
   "size_mb": 58,
   "min_supported_code": 30,
   "force_update": false,
-  "release_notes": "Mugiwara 2.0.1: Home più fluida sui box TV, aggiornamenti più affidabili (ripresa download, controllo spazio, messaggi chiari), nuovo accesso «La mia Mugiwara» in Home, episodi delle serie corretti",
-  "released_at": "2026-12-08T14:37:05Z"
+  "release_notes": "Mugiwara 2.0.2: nuova Live TV (preferiti riordinabili, «Di solito a quest'ora», «Sta per iniziare», categorie personalizzabili, canali numerati col telecomando, guida sulle card), nuovo header Film e Serie TV, correzioni grafiche su telefono",
+  "released_at": "2026-12-08T18:40:26Z"
 }
