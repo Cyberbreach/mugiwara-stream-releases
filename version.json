@@ -1,12 +1,12 @@
 {
-  "version_code": 505,
-  "version_name": "2.0.5",
-  "version_label": "v2.0.5-20261208",
+  "version_code": 506,
+  "version_name": "2.0.6",
+  "version_label": "v2.0.6-20261209",
   "apk_url": "https://github.com/Cyberbreach/mugiwara-stream-releases/releases/download/latest/mugiwara-stream-tv.apk",
-  "apk_url_mirror": "https://backend.mugiwara.top/download/mugiwara-stream-v2.0.5-20261208.apk",
+  "apk_url_mirror": "https://backend.mugiwara.top/download/mugiwara-stream-v2.0.6-20261209.apk",
   "size_mb": 52,
   "min_supported_code": 30,
   "force_update": false,
-  "release_notes": "Testi lunghi che scorrono, nuovo header in Sfoglia, Piattaforme e Le mie richieste",
-  "released_at": "2026-12-08T22:43:37Z"
+  "release_notes": "Chip evento stagionale con i colori dell'evento",
+  "released_at": "2026-12-08T23:16:29Z"
 }
