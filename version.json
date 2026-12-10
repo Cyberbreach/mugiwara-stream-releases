@@ -1,12 +1,12 @@
 {
-  "version_code": 508,
-  "version_name": "2.0.8",
-  "version_label": "v2.0.8-20261209",
+  "version_code": 509,
+  "version_name": "2.0.9",
+  "version_label": "v2.0.9-20261210",
   "apk_url": "https://github.com/Cyberbreach/mugiwara-stream-releases/releases/download/latest/mugiwara-stream-tv.apk",
-  "apk_url_mirror": "https://backend.mugiwara.top/download/mugiwara-stream-v2.0.8-20261209.apk",
+  "apk_url_mirror": "https://backend.mugiwara.top/download/mugiwara-stream-v2.0.9-20261210.apk",
   "size_mb": 52,
   "min_supported_code": 30,
   "force_update": false,
-  "release_notes": "Canali Mugiwara 24/7 (One Piece 24/7 e Canale Natale) nella Live TV, mini-guida canali nel player Live (tasto sinistra), trailer automatici nella Home sulle TV più potenti, Condividi il tuo Rewind su telefono, calendario anime con orari esatti.",
-  "released_at": "2026-12-09T19:42:52Z"
+  "release_notes": "Scegli la lingua preferita di anime e serie per ogni profilo: Automatica, Italiano o Sottotitolato (Impostazioni).",
+  "released_at": "2026-12-10T06:55:44Z"
 }
